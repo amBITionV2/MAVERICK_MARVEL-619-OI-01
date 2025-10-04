@@ -126,7 +126,7 @@ export default function WeatherPage() {
       stage: 'Tillering Stage',
       stage_kn: 'ಸಸಿ ಹಂತ',
       advisory: 'With expected rainfall this week, delay nitrogen application until after rain. Ensure proper drainage to prevent waterlogging. Monitor for blast disease.',
-      advisory_kn: 'ಈ ವಾರ ನಿರೀಕ್ಷಿತ ಮಳೆಯೊಂದಿಗೆ, ಮಳೆಯ ನಂತರ ಸಾರಜನಕ ಅನ್ವಯವನ್ನು ವಿಳಂಬಗೊಳಿಸಿ. ಜಲಾವೃತವಾಗುವುದನ್ನು ತಡೆಗಟ್ಟಲು ಸರಿಯಾದ ಒಳಚರಂಡಿ ಖಾತ್ರಿಪಡಿಸಿ. ಬ್ಲಾಸ್ಟ್ ರೋಗವನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ.',
+      advisory_kn: 'ಈ ವಾರ ನಿರೀಕ್ಷಿತ ಮಳೆಯೊಂದಿಗೆ, ಮಳೆಯ ನಂತರ ಸಾರಜನಕ ಅನ್ವಯವನ್ನು ವಿಳಂಬಗೊಳಿಸಿ. ಜಲಾವೃತವಾಗುವುದನ್ನು ತಡೆಗಟ್ಟಲು ಸರಿಯಾದ ಒಳಚರಂಡಿ ಖಾತ್ರಿಪಡಿಸಿ. ಬ್ಬಾಸ್ಟ್ ರೋಗವನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ.',
       priority: 'high'
     },
     {
@@ -377,7 +377,7 @@ export default function WeatherPage() {
                         <span className="inline-block w-2 h-2 bg-green-500 rounded-full mr-3 mt-2" />
                         <span>
                           {language === 'kn'
-                            : 'ಕೊಯ್ಲು ಮತ್ತು ಒಣಗಿಸುವ ಕಾರ್ಯಗಳು ಮುಂದುವರಿಸಬಹುದು'
+                            ? 'ಕೊಯ್ಲು ಮತ್ತು ಒಣಗಿಸುವ ಕಾರ್ಯಗಳು ಮುಂದುವರಿಸಬಹುದು'
                             : 'Harvesting and drying operations can proceed'
                           }
                         </span>

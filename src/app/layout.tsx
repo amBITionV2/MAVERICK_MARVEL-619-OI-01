@@ -28,8 +28,10 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <LanguageProvider>
-          {children}
-          <Toaster />
+          <div className="min-h-screen pb-20 md:pb-0">
+            {children}
+            <Toaster />
+          </div>
         </LanguageProvider>
       </body>
     </html>

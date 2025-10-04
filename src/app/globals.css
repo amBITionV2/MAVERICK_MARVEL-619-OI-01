@@ -45,89 +45,89 @@
 }
 
 :root {
-  --radius: 0.5rem;
+  --radius: 0.75rem;
   --font-inter: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-noto-kannada: 'Noto Sans Kannada', sans-serif;
   
-  /* Agricultural theme - Professional earthy palette */
-  --background: oklch(0.98 0.01 120);
-  --foreground: oklch(0.15 0.02 120);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.15 0.02 120);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.15 0.02 120);
+  /* Jambo-inspired dark neon palette */
+  --background: oklch(0.20 0.03 280); /* deep indigo */
+  --foreground: oklch(0.96 0.02 270);
+  --card: oklch(0.22 0.03 280);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
   
-  /* Earthy green primary - professional and agricultural */
-  --primary: oklch(0.45 0.12 145);
-  --primary-foreground: oklch(0.99 0 0);
+  /* Vibrant purple/indigo primary and soft blue secondary */
+  --primary: oklch(0.62 0.20 315); /* purple */
+  --primary-foreground: oklch(0.98 0.01 270);
+  --secondary: oklch(0.35 0.06 260); /* muted blue glass */
+  --secondary-foreground: var(--foreground);
   
-  /* Warm ochre secondary */
-  --secondary: oklch(0.92 0.03 85);
-  --secondary-foreground: oklch(0.25 0.02 120);
+  --muted: oklch(0.28 0.03 280);
+  --muted-foreground: oklch(0.75 0.02 270);
   
-  --muted: oklch(0.95 0.01 120);
-  --muted-foreground: oklch(0.50 0.02 120);
-  
-  --accent: oklch(0.88 0.06 145);
-  --accent-foreground: oklch(0.25 0.02 120);
+  --accent: oklch(0.55 0.12 255); /* electric blue */
+  --accent-foreground: var(--foreground);
   
   --destructive: oklch(0.55 0.22 25);
   --destructive-foreground: oklch(0.99 0 0);
   
-  /* High contrast borders for outdoor readability */
-  --border: oklch(0.88 0.01 120);
-  --input: oklch(0.88 0.01 120);
-  --ring: oklch(0.45 0.12 145);
+  /* Softer borders for glassmorphism */
+  --border: oklch(0.30 0.02 280);
+  --input: var(--border);
+  --ring: var(--primary);
   
-  --chart-1: oklch(0.45 0.12 145);
-  --chart-2: oklch(0.65 0.15 85);
-  --chart-3: oklch(0.50 0.08 180);
-  --chart-4: oklch(0.60 0.10 55);
-  --chart-5: oklch(0.55 0.08 210);
-  
-  --sidebar: oklch(0.98 0.01 120);
-  --sidebar-foreground: oklch(0.15 0.02 120);
-  --sidebar-primary: oklch(0.45 0.12 145);
-  --sidebar-primary-foreground: oklch(0.99 0 0);
-  --sidebar-accent: oklch(0.92 0.03 85);
-  --sidebar-accent-foreground: oklch(0.25 0.02 120);
-  --sidebar-border: oklch(0.88 0.01 120);
-  --sidebar-ring: oklch(0.45 0.12 145);
-}
-
-.dark {
-  --background: oklch(0.15 0.02 120);
-  --foreground: oklch(0.98 0.01 120);
-  --card: oklch(0.20 0.02 120);
-  --card-foreground: oklch(0.98 0.01 120);
-  --popover: oklch(0.20 0.02 120);
-  --popover-foreground: oklch(0.98 0.01 120);
-  --primary: oklch(0.55 0.12 145);
-  --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.25 0.02 85);
-  --secondary-foreground: oklch(0.98 0.01 120);
-  --muted: oklch(0.25 0.02 120);
-  --muted-foreground: oklch(0.65 0.02 120);
-  --accent: oklch(0.30 0.06 145);
-  --accent-foreground: oklch(0.98 0.01 120);
-  --destructive: oklch(0.60 0.22 25);
-  --destructive-foreground: oklch(0.99 0 0);
-  --border: oklch(0.30 0.02 120);
-  --input: oklch(0.30 0.02 120);
-  --ring: oklch(0.55 0.12 145);
-  --chart-1: oklch(0.55 0.12 145);
+  /* Chart colors tuned for dark backgrounds */
+  --chart-1: var(--primary);
   --chart-2: oklch(0.70 0.15 85);
   --chart-3: oklch(0.60 0.08 180);
   --chart-4: oklch(0.65 0.10 55);
   --chart-5: oklch(0.60 0.08 210);
-  --sidebar: oklch(0.20 0.02 120);
-  --sidebar-foreground: oklch(0.98 0.01 120);
-  --sidebar-primary: oklch(0.55 0.12 145);
-  --sidebar-primary-foreground: oklch(0.99 0 0);
-  --sidebar-accent: oklch(0.25 0.02 85);
-  --sidebar-accent-foreground: oklch(0.98 0.01 120);
-  --sidebar-border: oklch(0.30 0.02 120);
-  --sidebar-ring: oklch(0.55 0.12 145);
+  
+  --sidebar: oklch(0.22 0.03 280);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--secondary);
+  --sidebar-accent-foreground: var(--secondary-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+.dark {
+  /* Slightly brighter accents in explicit dark mode */
+  --background: oklch(0.18 0.03 280);
+  --foreground: oklch(0.96 0.02 270);
+  --card: oklch(0.20 0.03 280);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(0.65 0.22 315);
+  --primary-foreground: oklch(0.98 0.01 270);
+  --secondary: oklch(0.32 0.06 260);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.25 0.03 280);
+  --muted-foreground: oklch(0.70 0.02 270);
+  --accent: oklch(0.58 0.12 255);
+  --accent-foreground: var(--foreground);
+  --destructive: oklch(0.60 0.22 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.28 0.02 280);
+  --input: var(--border);
+  --ring: var(--primary);
+  --chart-1: var(--primary);
+  --chart-2: oklch(0.72 0.15 85);
+  --chart-3: oklch(0.62 0.08 180);
+  --chart-4: oklch(0.67 0.10 55);
+  --chart-5: oklch(0.62 0.08 210);
+  --sidebar: oklch(0.20 0.03 280);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--secondary);
+  --sidebar-accent-foreground: var(--secondary-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
 }
 
 @layer base {
@@ -144,7 +144,33 @@
   }
 }
 
+/* Ambient gradient glow inspired by the references */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(800px 400px at 50% 0%, color-mix(in oklab, var(--primary) 50%, transparent), transparent 60%),
+              radial-gradient(600px 300px at 85% 80%, color-mix(in oklab, var(--accent) 40%, transparent), transparent 60%),
+              linear-gradient(180deg, rgba(8,10,22,0.4), rgba(8,10,22,0.6));
+}
+
 /* Hide Next.js error overlay portal */
 nextjs-portal {
   display: none !important;
+}
+
+/* Utility: hide scrollbars in overflow containers */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+/* Utility: safe-area bottom padding for devices with home indicator */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
 }

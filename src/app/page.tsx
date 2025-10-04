@@ -21,8 +21,10 @@ import {
   Droplets,
   Package,
   TrendingUp,
-  Wheat
-} from 'lucide-react';
+  Wheat,
+  Home as HomeIcon
+ } from 'lucide-react';
+import Link from 'next/link';
 
 export default function Home() {
   const { t, language } = useLanguage();
@@ -197,6 +199,28 @@ export default function Home() {
               }
             </p>
           </Card>
+        </div>
+
+        {/* Easy Navigation (Quick Links) */}
+        <div className="mb-8">
+          <div className="flex flex-wrap gap-2">
+            <Link href="/" aria-label={t('nav.dashboard')} className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <HomeIcon className="h-4 w-4" />
+              <span className="font-medium">{t('nav.dashboard')}</span>
+            </Link>
+            <Link href="/weather" aria-label={t('nav.weather')} className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <Cloud className="h-4 w-4" />
+              <span className="font-medium">{t('nav.weather')}</span>
+            </Link>
+            <Link href="/market" aria-label={t('nav.market')} className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <TrendingUp className="h-4 w-4" />
+              <span className="font-medium">{t('nav.market')}</span>
+            </Link>
+            <Link href="/aetherfolio" aria-label="Portfolio" className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <Coins className="h-4 w-4" />
+              <span className="font-medium">{language === 'kn' ? 'ಪೋರ್ಟ್‌ಫೋಲಿಯೊ' : 'Portfolio'}</span>
+            </Link>
+          </div>
         </div>
 
         {/* Weather & Market Prices Grid */}
